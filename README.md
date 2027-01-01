@@ -58,7 +58,8 @@ Plateforme de communication intelligente pour l'Afrique de l'Ouest.
 | **VOKYVO** | Super-app africaine (chat, visio, IA, cours, actualités) | [vokyvo.com](https://vokyvo.com) |
 | **VOKYVO TV** | Chaîne TV linéaire 24/7 en HLS (FFmpeg + Nginx + Cloudflare) | [tv.vokyvo.com](https://tv.vokyvo.com/live/stream.m3u8) |
 | **VOKYVO Terminal** | Terminal de trading : Exness (Ed25519), COT CFTC, Retail Myfxbook, Fear & Greed, graphique lightweight-charts | [terminal.vokyvo.com](https://terminal.vokyvo.com) |
-| **VOKYVO Graph** | Graphique k-line + indicateurs (SMA, RSI, MACD, Ichimoku, SuperTrend, VWAP, dessins) | — |
+| **VOKYVO Graph** | Graphique k-line + indicateurs (SMA, RSI, MACD, Ichimoku, SuperTrend, VWAP, dessins) | [graph.vokyvo.com](https://graph.vokyvo.com) |
+| **Console API** | Console développeur / gestion API VOKYVO | [console.vokyvo.com](https://console.vokyvo.com) |
 | **Jarvis Vokyvo** | Assistant IA personnel (CLI, Tkinter, web React, Groq) | [github.com/aron733/jarvis](https://github.com/aron733/jarvis) |
 
 **Infra :** VPS Ubuntu (2 vCPU, 8 Go RAM), Nginx, Cloudflare, PostgreSQL 18, Redis, systemd, FFmpeg, Backblaze B2.
