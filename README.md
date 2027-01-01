@@ -43,8 +43,25 @@ Plateforme de communication intelligente pour l'Afrique de l'Ouest.
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
 
 ---
+
+
+---
+
+## 🧩 Mes projets
+
+| Projet | Description | Lien |
+|---|---|---|
+| **VOKYVO** | Super-app africaine (chat, visio, IA, cours, actualités) | [vokyvo.com](https://vokyvo.com) |
+| **VOKYVO TV** | Chaîne TV linéaire 24/7 en HLS (FFmpeg + Nginx + Cloudflare) | [tv.vokyvo.com](https://tv.vokyvo.com/live/stream.m3u8) |
+| **VOKYVO Terminal** | Terminal de trading : Exness (Ed25519), COT CFTC, Retail Myfxbook, Fear & Greed, graphique lightweight-charts | [terminal.vokyvo.com](https://terminal.vokyvo.com) |
+| **VOKYVO Graph** | Graphique k-line + indicateurs (SMA, RSI, MACD, Ichimoku, SuperTrend, VWAP, dessins) | — |
+| **Jarvis Vokyvo** | Assistant IA personnel (CLI, Tkinter, web React, Groq) | [github.com/aron733/jarvis](https://github.com/aron733/jarvis) |
+
+**Infra :** VPS Ubuntu (2 vCPU, 8 Go RAM), Nginx, Cloudflare, PostgreSQL 18, Redis, systemd, FFmpeg, Backblaze B2.
 
 ## 📊 Mes stats GitHub
 
